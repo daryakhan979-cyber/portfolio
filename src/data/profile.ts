@@ -228,40 +228,7 @@ export const certifications: Certification[] = [
     verifyUrl: "https://paste-your-real-certificate-link-here.com",
     category: "Water",
   },
-  {
-    name: "Deep Learning Specialization",
-    issuer: "DeepLearning.AI",
-    date: "2022-05",
-    credentialId: "REPLACE-ME-003",
-    verifyUrl: "https://www.coursera.org/account/accomplishments/specialization/REPLACE-ME",
-    category: "AI/ML",
-  },
-  {
-    name: "Machine Learning in Production",
-    issuer: "DeepLearning.AI",
-    date: "2023-02",
-    credentialId: "REPLACE-ME-004",
-    verifyUrl: "https://www.coursera.org/account/accomplishments/verify/REPLACE-ME",
-    category: "AI/ML",
-  },
-  {
-    name: "Meta Back-End Developer Professional Certificate",
-    issuer: "Meta",
-    date: "2021-08",
-    credentialId: "REPLACE-ME-005",
-    verifyUrl: "https://www.coursera.org/account/accomplishments/professional-cert/REPLACE-ME",
-    category: "Development",
-  },
-  {
-    name: "Foundations of Teaching for Learning",
-    issuer: "Commonwealth Education Trust",
-    date: "2022-09",
-    credentialId: "REPLACE-ME-006",
-    verifyUrl: "https://www.coursera.org/account/accomplishments/verify/REPLACE-ME",
-    category: "Teaching",
-  },
 ];
-
 // ---------------------------------------------------------------------------
 // Projects
 // ---------------------------------------------------------------------------
