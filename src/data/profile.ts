@@ -224,13 +224,9 @@ export const publications: Publication[] = [
 export const certifications: Certification[] = [
   // TODO: replace every entry — credential IDs and verify links are placeholders
   {
-    name: "AWS Certified Cloud Practitioner",
-    issuer: "Amazon Web Services",
-    date: "2024-03",
-    credentialId: "REPLACE-ME-001",
-    verifyUrl: "https://www.credly.com/badges/REPLACE-ME",
-    category: "Cloud",
-  },
+    name: "Sustainable Urban Water Systems",
+    issuer: "Politecnico Milano",
+    verifyUrl: "https://coursera.org/share/a5f3712cab0db5759640cf6b9f73fd55",
   {
     name: "Azure AI Fundamentals (AI-900)",
     issuer: "Microsoft",
