@@ -221,14 +221,14 @@ export const publications: Publication[] = [
 // ---------------------------------------------------------------------------
 // Certifications
 // ---------------------------------------------------------------------------
-export const certifications: Certification[] = [
-  {
-    name: "Sustainable Urban Water Systems",
-    issuer: "Politecnico di Milano",
-    verifyUrl: "https://paste-your-real-certificate-link-here.com",
-    category: "Water",
-  },
-];
+export type Certification = {
+  name: string;
+  issuer: string;
+  verifyUrl?: string;
+  date?: string;
+  credentialId?: string;
+  category?: string;
+};
 // ---------------------------------------------------------------------------
 // Projects
 // ---------------------------------------------------------------------------
