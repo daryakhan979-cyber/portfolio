@@ -222,18 +222,11 @@ export const publications: Publication[] = [
 // Certifications
 // ---------------------------------------------------------------------------
 export const certifications: Certification[] = [
-  // TODO: replace every entry — credential IDs and verify links are placeholders
   {
     name: "Sustainable Urban Water Systems",
-    issuer: "Politecnico Milano",
-    verifyUrl: "https://coursera.org/share/a5f3712cab0db5759640cf6b9f73fd55",
-  {
-    name: "Azure AI Fundamentals (AI-900)",
-    issuer: "Microsoft",
-    date: "2023-11",
-    credentialId: "REPLACE-ME-002",
-    verifyUrl: "https://learn.microsoft.com/api/credentials/share/en-us/REPLACE-ME",
-    category: "AI/ML",
+    issuer: "Politecnico di Milano",
+    verifyUrl: "https://paste-your-real-certificate-link-here.com",
+    category: "Water",
   },
   {
     name: "Deep Learning Specialization",
